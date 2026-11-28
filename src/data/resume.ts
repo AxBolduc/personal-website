@@ -7,10 +7,10 @@ export const DATA = {
   avatar: {
     src: "/me-avatar-320.webp",
     srcset: "/me-avatar-320.webp 320w, /me-avatar-640.webp 640w",
-    sizes: "(max-width: 680px) 96px, 120px",
+    sizes: "(max-width: 680px) 144px, 180px",
   },
   description:
-    "Software Engineer with 3+ years of experience building scalable backend systems and full-stack applications.",
+    "Software Engineer with nearly 4 years of experience building scalable backend systems and full-stack applications.",
   summary:
     "I specialize in TypeScript and Node.js ecosystems, event-driven architectures, and AWS infrastructure. I have a track record of leading system migrations, improving reliability, and delivering production features end-to-end across backend services, React applications, and cloud infrastructure.",
   contact: {
@@ -64,12 +64,12 @@ export const DATA = {
       description:
         "Own end-to-end feature delivery across React SPAs, Express services, and AWS infrastructure while leading reliability and developer-experience improvements.",
       highlights: [
+        "Led a zero-downtime authentication migration from Amazon Cognito to Auth0 with no customer-facing impact.",
+        "Led migration from eight repositories to a unified monorepo, reducing developer friction and enabling shared tooling and components.",
+        "Introduced end-to-end type safety across APIs and React apps using Zod schemas and OpenAPI-generated HTTP clients.",
         "Owned delivery of new features and defect fixes across six React SPAs and a shared Express monolith, shipping production code weekly.",
         "Architected version-stable REST endpoints for React frontends with idempotency, predictable status codes, and resource-oriented routes.",
         "Spearheaded strict TypeScript adoption across new and existing code as part of a development-team code quality initiative.",
-        "Led a zero-downtime authentication migration from Amazon Cognito to Auth0 with no customer-facing impact.",
-        "Introduced end-to-end type safety across APIs and React apps using Zod schemas and OpenAPI-generated HTTP clients.",
-        "Led migration from eight repositories to a unified monorepo, reducing developer friction and enabling shared tooling and components.",
         "Managed AWS infrastructure with Terraform for ECS backend deployments and dynamic CodePipeline CI/CD pipelines.",
       ],
     },

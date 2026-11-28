@@ -10,16 +10,17 @@ import { DATA } from '../data/resume';
         <p class="eyebrow">{DATA.role} · {DATA.location}</p>
         <h1>Hi, I’m {DATA.name.split(' ')[0]}.</h1>
         <p class="lede">{DATA.description}</p>
+        <p class="muted">{DATA.summary}</p>
+        <div class="actions">
+          <a class="button" href={`mailto:${DATA.contact.email}`}>Email me</a>
+          <a class="button secondary" href={DATA.contact.linkedin}>LinkedIn</a>
+          <a class="button secondary" href={DATA.contact.github}>GitHub</a>
+        </div>
       </div>
       <picture class="avatar">
         <source srcset={DATA.avatar.srcset} sizes={DATA.avatar.sizes} type="image/webp" />
-        <img src={DATA.avatar.src} alt={`Headshot of ${DATA.name}`} width="120" height="120" decoding="async" fetchpriority="high" />
+        <img src={DATA.avatar.src} alt={`Headshot of ${DATA.name}`} width="180" height="180" decoding="async" fetchpriority="high" />
       </picture>
-    </section>
-
-    <section class="section" id="about">
-      <h2>About</h2>
-      <p>{DATA.summary}</p>
     </section>
 
     <section class="section" id="work">
@@ -39,20 +40,6 @@ import { DATA } from '../data/resume';
               </div>
             </div>
             <span class="dates">{job.start} — {job.end}</span>
-          </article>
-        ))}
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <h2>Skills</h2>
-      <div class="skill-groups">
-        {DATA.skillGroups.map((group) => (
-          <article class="skill-group">
-            <h3>{group.label}</h3>
-            <div class="pills compact">
-              {group.items.map((skill) => <span class="pill">{skill}</span>)}
-            </div>
           </article>
         ))}
       </div>
@@ -90,6 +77,20 @@ import { DATA } from '../data/resume';
               </div>
             </div>
           </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        {DATA.skillGroups.map((group) => (
+          <article class="skill-group">
+            <h3>{group.label}</h3>
+            <div class="pills compact">
+              {group.items.map((skill) => <span class="pill">{skill}</span>)}
+            </div>
+          </article>
         ))}
       </div>
     </section>
