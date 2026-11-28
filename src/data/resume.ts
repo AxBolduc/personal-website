@@ -93,6 +93,23 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Tape to Tape Stats",
+      description:
+        "A run tracker for the roguelike hockey game Tape to Tape that records statistics and outcomes for every run.",
+      technologies: ["TypeScript", "React", "Cloudflare Workers", "C#"],
+      href: "https://tapetotape.axbolduc.com",
+      image: {
+        src: "/tape-to-tape-stats-header-640.webp",
+        srcset: "/tape-to-tape-stats-header-640.webp 640w, /tape-to-tape-stats-header-960.webp 960w",
+        sizes: "(max-width: 680px) calc(100vw - 3rem), 336px",
+        alt: "Tape to Tape Stats shared run page showing run stats and match results",
+      },
+      highlights: [
+        "Built a MelonLoader mod in C# that reports runs from the game automatically.",
+        "Runs on Cloudflare Workers and D1, with shareable public run pages and generated link-preview cards.",
+      ],
+    },
+    {
       title: "Gomlb",
       description:
         "A terminal-based UI application for browsing Major League Baseball games and statistics across past and present seasons.",
