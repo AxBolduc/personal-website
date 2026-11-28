@@ -7,10 +7,10 @@ export const DATA = {
   avatar: {
     src: "/me-avatar-320.webp",
     srcset: "/me-avatar-320.webp 320w, /me-avatar-640.webp 640w",
-    sizes: "(max-width: 680px) 96px, 120px",
+    sizes: "(max-width: 680px) 144px, 180px",
   },
   description:
-    "Software Engineer with 3+ years of experience building scalable backend systems and full-stack applications.",
+    "Software Engineer with nearly 4 years of experience building scalable backend systems and full-stack applications.",
   summary:
     "I specialize in TypeScript and Node.js ecosystems, event-driven architectures, and AWS infrastructure. I have a track record of leading system migrations, improving reliability, and delivering production features end-to-end across backend services, React applications, and cloud infrastructure.",
   contact: {
@@ -64,12 +64,12 @@ export const DATA = {
       description:
         "Own end-to-end feature delivery across React SPAs, Express services, and AWS infrastructure while leading reliability and developer-experience improvements.",
       highlights: [
+        "Led a zero-downtime authentication migration from Amazon Cognito to Auth0 with no customer-facing impact.",
+        "Led migration from eight repositories to a unified monorepo, reducing developer friction and enabling shared tooling and components.",
+        "Introduced end-to-end type safety across APIs and React apps using Zod schemas and OpenAPI-generated HTTP clients.",
         "Owned delivery of new features and defect fixes across six React SPAs and a shared Express monolith, shipping production code weekly.",
         "Architected version-stable REST endpoints for React frontends with idempotency, predictable status codes, and resource-oriented routes.",
         "Spearheaded strict TypeScript adoption across new and existing code as part of a development-team code quality initiative.",
-        "Led a zero-downtime authentication migration from Amazon Cognito to Auth0 with no customer-facing impact.",
-        "Introduced end-to-end type safety across APIs and React apps using Zod schemas and OpenAPI-generated HTTP clients.",
-        "Led migration from eight repositories to a unified monorepo, reducing developer friction and enabling shared tooling and components.",
         "Managed AWS infrastructure with Terraform for ECS backend deployments and dynamic CodePipeline CI/CD pipelines.",
       ],
     },
@@ -92,6 +92,23 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "Tape to Tape Stats",
+      description:
+        "A run tracker for the roguelike hockey game Tape to Tape that records statistics and outcomes for every run.",
+      technologies: ["TypeScript", "React", "Cloudflare Workers", "C#"],
+      href: "https://tapetotape.axbolduc.com",
+      image: {
+        src: "/tape-to-tape-stats-header-640.webp",
+        srcset: "/tape-to-tape-stats-header-640.webp 640w, /tape-to-tape-stats-header-960.webp 960w",
+        sizes: "(max-width: 680px) calc(100vw - 3rem), 336px",
+        alt: "Tape to Tape Stats shared run page showing run stats and match results",
+      },
+      highlights: [
+        "Built a MelonLoader mod in C# that reports runs from the game automatically.",
+        "Runs on Cloudflare Workers and D1, with shareable public run pages and generated link-preview cards.",
+      ],
+    },
     {
       title: "Gomlb",
       description:
